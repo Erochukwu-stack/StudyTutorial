@@ -1,0 +1,627 @@
+/* Reset Default Browser Styles */
+/* Set default cursor for the whole website */
+body {
+    cursor: default;
+}
+
+/* Keep buttons clickable with pointer cursor */
+button, a {
+    cursor: pointer;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Academic Blue Theme Colors */
+body {
+    background-color: #F4F7FB;
+    color: #1F2937;
+}
+
+/* Welcome Screen */
+#welcome-screen {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background-color: #1E3A8A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    z-index: 1000;
+}
+
+.welcome-content h1 {
+    margin-bottom: 20px;
+}
+
+#enter-btn {
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    background-color: #2563EB;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+#enter-btn:hover {
+    background-color: white;
+    color: #1E3A8A;
+}
+
+/* Hide main content initially */
+#main-content {
+    display: none;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    color: #1E3A8A;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #1F2937;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    color: #2563EB;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+/* Founder’s Note Section */
+.founder-note {
+    background-color: #FFFFFF;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.founder-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.founder-photo img {
+    width: 250px;              /* keep width */
+    height: 220px;             /* slightly taller */
+    object-fit: cover;
+    border-radius: 20px;       /* rounded corners */
+    border: 4px solid #2563EB; /* initial border color */
+    transition: transform 0.5s ease;
+    animation: borderColorCycle 5s infinite linear; /* continuous border animation */
+}
+
+/* Subtle zoom on hover */
+.founder-photo img:hover {
+    transform: scale(1.05);
+}
+
+/* Keyframes for 5-color animated border */
+@keyframes borderColorCycle {
+    0%   { border-color: #2563EB; }   /* deep blue */
+    20%  { border-color: #38BDF8; }   /* sky blue */
+    40%  { border-color: #1E3A8A; }   /* navy */
+    60%  { border-color: #60A5FA; }   /* lighter blue */
+    80%  { border-color: #3B82F6; }   /* vibrant blue */
+    100% { border-color: #2563EB; }   /* loop back to deep blue */
+}
+
+
+.founder-text h2 {
+    color: #1E3A8A;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.founder-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #1F2937;
+    max-width: 600px;
+}
+
+
+.hero h1 {
+    font-size: 40px;
+    color: #1E3A8A;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+
+    /* Navigation */
+    nav {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+        align-items: center;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    /* Hero Section */
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    /* Welcome Button */
+    #enter-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
+
+/* About Us Section */
+.about-us {
+    background-color: #F4F7FB;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.about-us h2 {
+    color: #1E3A8A;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about-us p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #1F2937;
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+}
+
+/* About Images Grid */
+.about-images {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.about-image img {
+    width: 250px;             /* keep width */
+    height: 250px;            /* taller container for faces */
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+/* Floating Animation Keyframes */
+@keyframes float {
+    0%   { transform: translateY(0px); }
+    50%  { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Apply Floating Animation */
+.about-image img {
+    animation: float 4s ease-in-out infinite;
+}
+.about-image:nth-child(1) img { animation-delay: 0s; }
+.about-image:nth-child(2) img { animation-delay: 0.5s; }
+.about-image:nth-child(3) img { animation-delay: 1s; }
+.about-image:nth-child(4) img { animation-delay: 1.5s; }
+.about-image:nth-child(5) img { animation-delay: 2s; }
+
+
+
+/* Hover Animation for Fun Images */
+.about-image img:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Fade-in Animation on Scroll */
+.about-image {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 1s ease;
+}
+
+.about-image.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+.about-images {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* PDF Resources Section */
+.pdf-resources {
+    background-color: #FFFFFF;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.pdf-resources h2 {
+    color: #1E3A8A;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.pdf-resources p {
+    font-size: 18px;
+    color: #1F2937;
+    margin-bottom: 40px;
+}
+
+/* PDF Grid Layout */
+.pdf-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* PDF Card */
+.pdf-card {
+    padding: 20px;
+    width: 200px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+    /* Animations */
+    animation: floatPdf 6s ease-in-out infinite, pdfBgCycle 9s linear infinite;
+    
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+/* Hover Effect */
+.pdf-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Card Titles */
+.pdf-card h3 {
+    font-size: 20px;
+    color: #1E3A8A;
+    margin-bottom: 10px;
+}
+
+/* Download Link */
+.pdf-card a {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #2563EB;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.pdf-card a:hover {
+    background-color: #38BDF8;
+}
+
+.pdf-card.show {
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.6s ease;
+}
+/* Floating Animation for PDF Cards */
+@keyframes floatPdf {
+    0%   { transform: translateY(0px); }
+    50%  { transform: translateY(-5px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Keyframes for background color cycle */
+@keyframes pdfBgCycle {
+    0%   { background-color: #FFFFFF; }   /* white */
+    25%  { background-color: #E5E7EB; }   /* ash/light gray */
+    50%  { background-color: #000000; }   /* true black */
+    75%  { background-color: #9CA3AF; }   /* mid gray */
+    100% { background-color: #FFFFFF; }   /* back to white */
+}
+
+
+/* Apply animated background to PDF cards */
+.pdf-card {
+    animation: floatPdf 6s ease-in-out infinite, pdfBgCycle 9s linear infinite;
+}
+.pdf-card h3, .pdf-card a {
+    transition: color 0.5s ease;
+}
+.pdf-card:nth-child(odd) h3, 
+.pdf-card:nth-child(odd) a {
+    color: #1E3A8A; /* text for light backgrounds */
+}
+.pdf-card:nth-child(even) h3, 
+.pdf-card:nth-child(even) a {
+    color: #8ea7da; /* text for darker backgrounds */
+}
+
+/* Apply floating animation to all PDF cards */
+.pdf-card {
+    animation: floatPdf 6s ease-in-out infinite;
+}
+.pdf-card:nth-child(1) { animation-delay: 0s; }
+.pdf-card:nth-child(2) { animation-delay: 1s; }
+.pdf-card:nth-child(3) { animation-delay: 2s; }
+.pdf-card:nth-child(4) { animation-delay: 0.5s; }
+.pdf-card:nth-child(5) { animation-delay: 1.5s; }
+.pdf-card:nth-child(6) { animation-delay: 2.5s; }
+.pdf-card:nth-child(7) { animation-delay: 3s; }
+
+
+/* Fade-in animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 1s ease;
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* Mini Games Section */
+.mini-games {
+    background-color: #F4F7FB;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.mini-games h2 {
+    color: #1E3A8A;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.mini-games p {
+    font-size: 18px;
+    color: #1F2937;
+    margin-bottom: 20px;
+}
+
+.game-container {
+    background-color: #FFFFFF;
+    padding: 30px;
+    display: inline-block;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    max-width: 300px;
+
+    #catchGame {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* center everything horizontally */
+    justify-content: center;
+    margin: 0 auto;      /* center container on page */
+}
+
+}
+
+.game-container input {
+    width: 80%;
+    padding: 8px;
+    font-size: 16px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid #CBD5E1;
+}
+
+.game-container button {
+    padding: 10px 15px;
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.game-container button:hover {
+    background-color: #38BDF8;
+}
+
+#gameMessage {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #1E3A8A;
+}
+#gameCanvas {
+    background-color: #FFFFFF;
+    border: 2px solid #2563EB;
+    border-radius: 10px;
+    display: block;
+    margin: 15px auto;
+}
+
+/* Stack games vertically with spacing */
+.game-wrapper {
+    margin-bottom: 50px; /* space between games */
+}
+
+
+/* Memory Game Grid */
+.memory-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 60px);
+    grid-gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Individual Memory Card */
+.memory-card {
+    width: 60px;
+    height: 60px;
+    background-color: #2563EB;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+/* Prevent text selection on cards, cross-browser */
+    -webkit-user-select: none; /* Safari */
+    -moz-user-select: none;    /* Firefox */
+    -ms-user-select: none;     /* IE10+ */
+    user-select: none;         /* Standard */
+
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.memory-card.flipped {
+    background-color: #38BDF8;
+    transform: rotateY(180deg);
+}
+
+.catch-controls {
+    margin-bottom: 10px;
+}
+
+.catch-controls button {
+    padding: 8px 12px;
+    margin: 0 5px;
+    border-radius: 8px;
+    border: none;
+    background-color: #2563EB;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.catch-controls button:hover {
+    background-color: #38BDF8;
+}
+
+/* Pop-in animation for game containers */
+@keyframes popIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    60% {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.game-container {
+    animation: popIn 0.8s ease forwards;
+}
+
+.delay-1 { animation-delay: 0.2s; }
+.delay-2 { animation-delay: 0.5s; }
+.delay-3 { animation-delay: 0.8s; }
+
+/* Hover effect for PDF cards and game containers */
+.pdf-card, .game-container {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pdf-card:hover, .game-container:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.fun-image {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease forwards;
+    animation-delay: 0.2s; /* can vary per image */
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Footer */
+footer {
+    margin-top: 20px;
+    padding: 15px 0;
+    text-align: center;
+    background-color: #1E3A8A;
+    color: #fff;
+    font-size: 14px;
+}
+.hero-video {
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px; /* space between video and next content */
+}
+
+.hero-video video {
+    width: 90%;       /* makes it responsive */
+    max-width: 800px; /* limits size on large screens */
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+
+

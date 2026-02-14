@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Study Group 101</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Welcome Screen -->
+    <div id="welcome-screen">
+        <div class="welcome-content">
+            <h1>Welcome to Study Group 101</h1>
+            <button id="enter-btn">Enter</button>
+        </div>
+    </div>
+
+    <!-- Main Website Content -->
+    <div id="main-content">
+
+        <!-- Navigation -->
+        <nav>
+            <h2 class="logo">SG 101</h2>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#founder-note">Founder</a></li>
+                <li><a href="#about-us">About Us</a></li>
+                <li><a href="#">Resources</a></li>
+                <li><a href="#">Games</a></li>
+            </ul>
+        </nav>
+        
+
+            <!-- Hero / Welcome Video -->
+<div class="hero-video">
+    <video autoplay muted loop>
+        <source src="Video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</div>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Empowering Minds. Building Futures.</h1>
+            <p>Welcome to a place where learning meets excellence.</p>
+        </section>
+
+        <!-- Founder’s Note Section -->
+<section class="founder-note" id="founder-note">
+    <div class="founder-container">
+        <div class="founder-photo">
+            <img src="david.jpeg" alt="King David">
+        </div>
+        <div class="founder-text">
+            <h2>Founder's Note</h2>
+            <p>
+                Welcome to Study Group 101! Our mission is to create a friendly 
+                learning environment where every student feels inspired. We believe that 
+                learning can be fun, engaging, and meaningful. We are all welcomr to this journey 
+                of growth and discovery, and let's build bright futures together. We are 
+                excited to have you here!
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- About Us Section -->
+<section class="about-us" id="about-us">
+    <h2>About Us</h2>
+    <p>
+        Study Group 101 is a place where learning meets creativity. 
+        We focus on making education fun, engaging, and accessible for every student. 
+        Our team of dedicated tutors, Professor Esther, Scientist Stella,
+        Professor Amina and Einstein Gabby and Almighty Presido
+        ensures that every lesson is interactive 
+        and easy to understand. We believe in growth, curiosity, and teamwork.
+    </p>
+
+    <!-- Fun Images -->
+    <div class="about-images">
+        <div class="about-image">
+            <img src="Image1.jpeg" alt="Fun Activity 1">
+        </div>
+        <div class="about-image">
+            <img src="Image2.jpeg" alt="Fun Activity 2">
+        </div>
+        <div class="about-image">
+            <img src="Image3.jpeg" alt="Fun Activity 3">
+        </div>
+            <div class="about-image">
+            <img src="Image4.jpeg" alt="Fun Activity 4">
+        </div>
+            <div class="about-image">
+            <img src="Image5.jpeg" alt="Fun Activity 5">
+        </div>
+    </div>
+</section>
+
+
+<!-- PDF Resources Section -->
+<section class="pdf-resources" id="pdf-resources">
+    <h2>Study Resources</h2>
+    <p>Access and download PDFs to help you study efficiently.</p>
+
+    <div class="pdf-grid">
+        <div class="pdf-card">
+            <h3>MTH 101</h3>
+            <a href="MTH 101 past questions-1.pdf" download>Download PDF</a>
+        </div>
+        <div class="pdf-card">
+            <h3>PHY 101</h3>
+            <a href="Phy 101.pdf" download>Download PDF</a>
+        </div>
+        <div class="pdf-card">
+            <h3>CHM 101</h3>
+            <a href="Generral Chemistry 1 lecture note 2025.pdf" download>Download PDF</a>
+        </div>
+        <div class="pdf-card">
+            <h3>GST 111</h3>
+            <a href="GST 101 1ST LECTURE.docx" download>Download PDF</a>
+        </div>
+        <div class="pdf-card">
+            <h3>CSC 101</h3>
+            <a href="ICT_Essentials_v1.0_SampleChapter.pdf" download>Download PDF</a>
+        </div>
+            <div class="pdf-card">
+        <h3>GET 101</h3>
+            <a href="Philosophy of science-1.pdf" download>Download PDF</a>
+        </div>
+        <div class="pdf-card">
+            <h3>GET Past Questions</h3>
+        <a href="Engineer in society PQ Answers.pdf" download>Download PDF</a>
+    </div>
+    </div>
+</section>
+
+
+<section class="mini-games" id="mini-games">
+    <h2>Mini Games</h2>
+    <p>Have some fun while learning! Try out our interactive games.</p>
+
+    <!-- Guess the Number Game -->
+    <div class="game-wrapper">
+        <div class="game-container delay-1" id="guessGame">
+            <h3>Guess the Number!</h3>
+            <p>Enter a number between 1 and 100:</p>
+            <input type="number" id="guessInput" min="1" max="100" placeholder="Your guess">
+            <button id="guessBtn">Guess</button>
+            <p id="gameMessage"></p>
+        </div>
+    </div>
+
+    <!-- Catch the Ball Game -->
+    <div class="game-wrapper">
+        <div class="game-container delay-2" id="catchGame">
+            <h3>Catch the Ball!</h3>
+            <p>Move the paddle left/right to catch the falling ball.</p>
+
+            <div class="catch-controls">
+                <button id="startBtn">Start</button>
+                <button id="pauseBtn">Pause</button>
+                <button id="stopBtn">Stop</button>
+            </div>
+
+            <canvas id="gameCanvas" width="300" height="300"></canvas>
+            <p id="catchMessage"></p>
+        </div>
+    </div>
+
+    <!-- Memory Card Matching Game -->
+<div class="game-wrapper">
+    <div class="game-container delay-3" id="memoryGame">
+        <h3>Memory Match Game</h3>
+        <p>Find all matching pairs!</p>
+        <div class="memory-grid" id="memoryGrid">
+            <!-- Cards will be generated dynamically via JavaScript -->
+        </div>
+        <p id="memoryMessage"></p>
+    </div>
+</div>
+
+
+
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 Your Tutorial Group. All rights reserved.</p>
+</footer>
+    </div>
+
+    <!-- Welcome Audio -->
+    <audio id="welcome-audio" src="welcome.mp3"></audio>
+
+    <!-- Link JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
